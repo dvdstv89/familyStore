@@ -1,0 +1,15 @@
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Domain.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Domain.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

@@ -1,0 +1,17 @@
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Negocio.deps.json
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Negocio.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Negocio.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.csproj.AssemblyReference.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.AssemblyInfoInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.AssemblyInfo.cs
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.csproj.CoreCompileInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.csproj.Up2Date
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\refint\Negocio.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\Negocio.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\obj\Debug\net8.0\ref\Negocio.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Entidades.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Entidades.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Application\bin\Debug\net8.0\Shared.pdb

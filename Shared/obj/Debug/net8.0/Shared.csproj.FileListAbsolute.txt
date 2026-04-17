@@ -1,0 +1,12 @@
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\bin\Debug\net8.0\Shared.deps.json
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\bin\Debug\net8.0\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\bin\Debug\net8.0\Shared.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.AssemblyInfoInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.AssemblyInfo.cs
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.csproj.CoreCompileInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\refint\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\ref\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Shared\obj\Debug\net8.0\Shared.csproj.AssemblyReference.cache

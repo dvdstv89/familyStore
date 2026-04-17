@@ -1,0 +1,113 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>API</name>
+    </assembly>
+    <members>
+        <member name="M:API.Controllers.ItemController.GetAll">
+            <summary>
+            Obtiene todos los items disponibles
+            </summary>
+            <returns>Lista de items</returns>
+        </member>
+        <member name="M:API.Controllers.ItemController.GetById(System.Int32)">
+            <summary>
+            Obtiene un item específico por su ID
+            </summary>
+            <param name="id">ID del item a consultar</param>
+            <returns>Item encontrado</returns>
+        </member>
+        <member name="M:API.Controllers.ItemController.Create(Shared.DTOs.Item.CrearItemDto)">
+            <summary>
+            Crea un nuevo item
+            </summary>
+            <param name="dto">Datos del item a crear</param>
+            <returns>ID del item creado</returns>
+        </member>
+        <member name="M:API.Controllers.ItemController.Update(System.Int32,Shared.DTOs.Item.ActualizarItemDto)">
+            <summary>
+            Actualiza un item existente
+            </summary>
+            <param name="id">ID del item a actualizar</param>
+            <param name="dto">Datos actualizados del item</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+        <member name="M:API.Controllers.ItemController.Delete(System.Int32)">
+            <summary>
+            Elimina un item
+            </summary>
+            <param name="id">ID del item a eliminar</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+        <member name="M:API.Controllers.MonedaController.GetAll">
+            <summary>
+            Obtiene todos las monedas disponibles
+            </summary>
+            <returns>Lista de monedas</returns>
+        </member>
+        <member name="M:API.Controllers.MonedaController.GetById(System.Int32)">
+            <summary>
+            Obtiene una moneda específica por su ID
+            </summary>
+            <param name="id">ID de la moneda a consultar</param>
+            <returns>Moneda encontrada</returns>
+        </member>
+        <member name="M:API.Controllers.MonedaController.Create(Shared.DTOs.Moneda.GestionarMonedaDto)">
+            <summary>
+            Crea una nueva moneda
+            </summary>
+            <param name="dto">Datos de la moneda a crear</param>
+            <returns>ID de la moneda creada</returns>
+        </member>
+        <member name="M:API.Controllers.MonedaController.Update(System.Int32,Shared.DTOs.Moneda.GestionarMonedaDto)">
+            <summary>
+            Actualiza una moneda existente
+            </summary>
+            <param name="id">ID de la moneda a actualizar</param>
+            <param name="dto">Datos actualizados de la moneda</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+        <member name="M:API.Controllers.MonedaController.Delete(System.Int32)">
+            <summary>
+            Elimina una moneda
+            </summary>
+            <param name="id">ID de la moneda a eliminar</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+        <member name="M:API.Controllers.TagController.GetAll">
+            <summary>
+            Obtiene todos los tags disponibles
+            </summary>
+            <returns>Lista de tags</returns>
+        </member>
+        <member name="M:API.Controllers.TagController.GetById(System.Int32)">
+            <summary>
+            Obtiene un tag específico por su ID
+            </summary>
+            <param name="id">ID del tag a consultar</param>
+            <returns>Tag encontrado</returns>
+        </member>
+        <member name="M:API.Controllers.TagController.Create(Shared.DTOs.Tag.GestionarTagDto)">
+            <summary>
+            Crea un nuevo tag
+            </summary>
+            <param name="dto">Datos del tag a crear</param>
+            <returns>ID del tag creado</returns>
+        </member>
+        <member name="M:API.Controllers.TagController.Update(System.Int32,Shared.DTOs.Tag.GestionarTagDto)">
+            <summary>
+            Actualiza un tag existente
+            </summary>
+            <param name="id">ID del tag a actualizar</param>
+            <param name="dto">Datos actualizados del tag</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+        <member name="M:API.Controllers.TagController.Delete(System.Int32)">
+            <summary>
+            Elimina un tag
+            </summary>
+            <param name="id">ID del tag a eliminar</param>
+            <returns>Mensaje de confirmación</returns>
+        </member>
+    </members>
+</doc>

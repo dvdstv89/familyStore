@@ -1,0 +1,17 @@
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Datos.deps.json
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Datos.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Datos.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Entidades.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Entidades.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.csproj.AssemblyReference.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.AssemblyInfoInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.AssemblyInfo.cs
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.csproj.CoreCompileInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.csproj.Up2Date
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\refint\Datos.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\Datos.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\obj\Debug\net8.0\ref\Datos.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Shared.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Infrastructure\bin\Debug\net8.0\Shared.pdb

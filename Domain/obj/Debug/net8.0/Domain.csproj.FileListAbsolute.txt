@@ -1,0 +1,11 @@
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\bin\Debug\net8.0\Domain.deps.json
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\bin\Debug\net8.0\Domain.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\bin\Debug\net8.0\Domain.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfoInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.AssemblyInfo.cs
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.csproj.CoreCompileInputs.cache
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\refint\Domain.dll
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\Domain.pdb
+D:\VisualStudioMyProject\FamilyStore\FamilyStore\Domain\obj\Debug\net8.0\ref\Domain.dll
